@@ -1,8 +1,6 @@
-# API
+# Core
 
-## Core
-
-## Serialization
+# Serialization
 * Input
 * Output
 * Serializer
@@ -18,3 +16,9 @@
 ** STRING_UTF8
 ** STRING
 ** DATE
+
+# Text
+
+## Parsers
+
+## Formatters
