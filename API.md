@@ -16,21 +16,23 @@ An interface for converting an object to and from a stream of bytes.
 * `write(Output, T) : long`
 
 ### Serializers
-* DOUBLE
-* FLOAT
-* BOOLEAN
-* BYTE (uint8)
-* CHAR (uint16)
-* SHORT (int16)
-* INTEGER (int32)
-* LONG (int64)
-* STRING_ASCII
-* STRING_UTF8
-* STRING
-* DATE
-* LOCAL_DATE
-* LOCAL_DATE_TIME
-* LOCAL_TIME
+* DOUBLE : `double`
+* FLOAT : `float`
+* BOOLEAN : `boolean`
+* BYTE (uint8) : `byte`
+* CHAR (uint16) : `char`
+* SHORT (int16) : `short`
+* INTEGER (int32) : `int`
+* UNSIGNED_INTEGER (uint32) : `long`
+* LONG (int64) : `long`
+* STRING_ASCII : `CharSequence`
+* STRING_UTF8 : `CharSequence`
+* STRING : `CharSequence`
+* DATE : `java.util.Date`
+* DATE_TIME : `org.joda.time.DateTime`
+* LOCAL_DATE : `org.joda.time.LocalDate`
+* LOCAL_DATE_TIME : `org.joda.time.LocalDateTime`
+* LOCAL_TIME : `org.joda.time.LocalTime`
 
 # Text
 
