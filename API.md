@@ -112,12 +112,20 @@ A channel that can write objects.
 An input and output channel used to transmit data betweens objects in the same container.
 
 # Endpoints
-Endpoints are used to connect to external systems (i.e. messaging queues, databases, file systems).
+Endpoints are used to connect to external systems (i.e. web services, messaging queues, databases, file systems).
 
 ## Endpoint
+An object that encapsulates a connection.
+
 ### Methods
-* `connect() : void`
+* `connect(URI) : void`
 * `close() : void`
+
+### Implementations
+* File System
+* Web Service
+# Database
+# Message Queue
 
 # Services
 Services define the lifecycle for objects in a container.
