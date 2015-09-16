@@ -98,15 +98,26 @@ A channel that can read objects.
 
 ### Methods
 * `read() : T`
+* `commit() : void`
+* `rollback() : void`
 
 ## OutputChannel
 A channel that can write objects.
 
 ### Methods
 * `write(T) : void`
+* `flush() : void`
 
 ## Queue
 An input and output channel used to transmit data betweens objects in the same container.
+
+# Endpoints
+Endpoints are used to connect to external systems (i.e. messaging queues, databases, file systems).
+
+## Endpoint
+### Methods
+* `connect() : void`
+* `close() : void`
 
 # Services
 Services define the lifecycle for objects in a container.
