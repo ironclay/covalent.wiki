@@ -93,6 +93,11 @@ Support for using Avro's binary encoding. It's compact and supports rich data st
 # Messaging
 Channels are used to transmit data between objects.
 
+## Channel
+### Methods
+* `getCount() : long`
+* `getWaitTime() : long`
+
 ## InputChannel
 A channel that can read objects.
 
@@ -100,8 +105,6 @@ A channel that can read objects.
 * `read() : T`
 * `commit() : void`
 * `rollback() : void`
-* `getCount() : long`
-* `getWaitTime() : long`
 
 ## OutputChannel
 A channel that can write objects.
@@ -110,8 +113,6 @@ A channel that can write objects.
 * `write(T) : void`
 * `flush() : void`
 * `discard() : void`
-* `getCount() : long`
-* `getWaitTime() : long`
 
 ## Queue
 An input and output channel used to transmit data betweens objects in the same container. It's typically backed by an in-memory blocking queue but could be optionally configured to overflow to disk.
