@@ -12,6 +12,10 @@ An interface for writing Java primitive types to a stream of bytes.
 ## Serializer
 An interface for converting an object to and from a stream of bytes.
 
+* `read(Input) : T`
+* `write(Output, T) : long`
+
+### Serializers
 * DOUBLE
 * FLOAT
 * BOOLEAN
