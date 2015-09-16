@@ -155,8 +155,5 @@ An object that writes data to an endpoint.
 ## Processor
 An object that manipulates data. It receives data from a service, manipulates it and sends it to another service.
 
-# Text
-
-## Parsers
-
-## Formatters
+# Transactions
+Transactions allow for data to be read from and written to endpoints as a single, atomic operation. Either all of the operations will complete or none of them. Consumers and producers that are participating in the transaction must be within the same container.
