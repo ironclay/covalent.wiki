@@ -89,6 +89,22 @@ An interface for converting an object to and from a stream of bytes.
 #### Avro
 * BINARY : `T`
 
+# Messaging
+Channels are used to transmit data between objects.
+
+## InputChannel
+A channel that can read objects.
+
+* `read() : T`
+
+## OutputChannel
+A channel that can write objects.
+
+* `write(T) : void`
+
+## Queue
+An input and output channel used to transmit data betweens objects in the same container.
+
 # Text
 
 ## Parsers
