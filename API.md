@@ -95,11 +95,13 @@ Channels are used to transmit data between objects.
 ## InputChannel
 A channel that can read objects.
 
+### Methods
 * `read() : T`
 
 ## OutputChannel
 A channel that can write objects.
 
+### Methods
 * `write(T) : void`
 
 ## Queue
