@@ -125,7 +125,7 @@ An object that reads data from an endpoint.
 An object that writes data to an endpoint.
 
 ## Processor
-An object that manipulates data. It receives data from a service, manipulates it and sends to another service.
+An object that manipulates data. It receives data from a service, manipulates it and sends it to another service.
 
 # Text
 
