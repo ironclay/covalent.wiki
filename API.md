@@ -27,6 +27,7 @@ An interface for reading Java primitive types from a stream of bytes.
 * `DataInputAdapter` - read from a `java.io.DataInput`
 * `ByteArrayInput` - read from a `byte[]`
 * `ByteBufferInput` - read from a `java.nio.ByteBuffer`
+* `UnsafeInput`
 
 ## Output
 An interface for writing Java primitive types to a stream of bytes.
@@ -48,6 +49,7 @@ An interface for writing Java primitive types to a stream of bytes.
 * `DataOutputAdapter` - write to a `java.io.DataOutput`
 * `ByteArrayOutput` - write to a `byte[]`
 * `ByteBufferOutput` - write to a `java.nio.ByteBuffer`
+* `UnsafeOutput`
 
 ## Serializer
 An interface for converting an object to and from a stream of bytes.
@@ -77,6 +79,12 @@ An interface for converting an object to and from a stream of bytes.
 * LOCAL_DATE : `org.joda.time.LocalDate`
 * LOCAL_DATE_TIME : `org.joda.time.LocalDateTime`
 * LOCAL_TIME : `org.joda.time.LocalTime`
+
+#### Jackson
+* JSON : `org.codehaus.jackson.JsonNode`
+
+#### Jackson 2
+* JSON : `com.fasterxml.jackson.databind.JsonNode`
 
 # Text
 
