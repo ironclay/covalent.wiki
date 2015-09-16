@@ -87,6 +87,7 @@ An interface for converting an object to and from a stream of bytes.
 * JSON : `com.fasterxml.jackson.databind.JsonNode`
 
 #### Avro
+Support for using Avro's binary encoding. It's compact and supports rich data structures.
 * BINARY : `T`
 
 # Messaging
