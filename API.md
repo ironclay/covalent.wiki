@@ -108,6 +108,25 @@ A channel that can write objects.
 ## Queue
 An input and output channel used to transmit data betweens objects in the same container.
 
+# Services
+Services define the lifecycle for objects in a container.
+
+## Service
+### Methods
+* `start() : void`
+* `stop() : void`
+* `pause() : void`
+* `interrupt() : void`
+
+## Consumer
+An object that reads data from an endpoint.
+
+## Producer
+An object that writes data to an endpoint.
+
+## Processor
+An object that manipulates data. It receives data from a service, manipulates it and sends to another service.
+
 # Text
 
 ## Parsers
