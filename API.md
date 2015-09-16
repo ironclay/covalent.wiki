@@ -29,7 +29,10 @@ An interface for converting an object to and from a stream of bytes.
 * STRING_UTF8 : `CharSequence`
 * STRING : `CharSequence`
 * DATE : `java.util.Date`
+
+### Joda-Time
 * DATE_TIME : `org.joda.time.DateTime`
+* DATE_MIDNIGHT : `org.joda.time.DateMidnight`
 * LOCAL_DATE : `org.joda.time.LocalDate`
 * LOCAL_DATE_TIME : `org.joda.time.LocalDateTime`
 * LOCAL_TIME : `org.joda.time.LocalTime`
