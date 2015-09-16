@@ -10,13 +10,13 @@ An interface for reading Java primitive types from a stream of bytes.
 * `readChar() : char`
 * `readDouble() : double`
 * `readFloat() : float`
-* `readInt8() : byte`
-* `readInt16() : short`
-* `readInt32() : int`
-* `readInt64() : long`
-* `readUInt8() : int`
-* `readUInt16() : int`
-* `readUInt32() : long`
+* `readByte() : byte`
+* `readShort() : short`
+* `readInt() : int`
+* `readLong() : long`
+* `readUnsignedByte() : int`
+* `readUnsignedShort() : int`
+* `readUnsignedLong() : long`
 * `readUTF() : CharSequence`
 * `read(byte[]) : void`
 * `read(byte[], int, int) : void`
@@ -25,11 +25,23 @@ An interface for reading Java primitive types from a stream of bytes.
 ## Output
 An interface for writing Java primitive types to a stream of bytes.
 
+* `writeBoolean(boolean) : void`
+* `writeChar(char) : void`
+* `writeDouble(double) : void`
+* `writeFloat(float) : void`
+* `writeByte(int) : void`
+* `writeShort(int) : void`
+* `writeInt(long) : void`
+* `writeLong(long) : void`
+* `write(byte[]) : void`
+* `write(byte[], int, int) : void`
+* `writeUTF(CharSequence) : void`
+
 ## Serializer
 An interface for converting an object to and from a stream of bytes.
 
 * `read(Input) : T`
-* `write(Output, T) : long`
+* `write(Output, T) : void`
 
 ### Serializers
 * DOUBLE : `double`
