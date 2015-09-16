@@ -24,11 +24,9 @@ An interface for reading Java primitive types from a stream of bytes.
 * `skip(long) : void`
 
 ### Implementations
-* `DataInputAdapter`
-* `ByteArrayInput`
-** `set(byte[]) : void`
-* `ByteBufferInput`
-** set(ByteBuffer) void`
+* `DataInputAdapter` - read from a `java.io.DataInput`
+* `ByteArrayInput` - read from a `byte[]`
+* `ByteBufferInput` - read from a `java.nio.ByteBuffer`
 
 ## Output
 An interface for writing Java primitive types to a stream of bytes.
@@ -47,14 +45,9 @@ An interface for writing Java primitive types to a stream of bytes.
 * `writeUTF(CharSequence) : void`
 
 ### Implementations
-* `DataOutputAdapter`
-* `ByteArrayOutput`
-** `get() : byte[]`
-** `get(ByteBuffer) : void`
-** `get(byte[]) : int`
-** `get(byte[], int, int) : int`
-* `ByteBufferOutput`
-** `get() : ByteBuffer`
+* `DataOutputAdapter` - write to a `java.io.DataOutput`
+* `ByteArrayOutput` - write to a `byte[]`
+* `ByteBufferOutput` - write to a `java.nio.ByteBuffer`
 
 ## Serializer
 An interface for converting an object to and from a stream of bytes.
