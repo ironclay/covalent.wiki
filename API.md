@@ -124,8 +124,16 @@ An object that encapsulates a connection.
 ### Implementations
 * File System
 * Web Service
-# Database
-# Message Queue
+* Database
+* Message Queue
+
+#### File Systems
+* HDFS
+* FTP/SFTP
+* S3
+
+#### Databases
+* JDBC
 
 # Services
 Services define the lifecycle for objects in a container.
