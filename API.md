@@ -6,6 +6,22 @@ Serialization is used to efficiently store or transmit data.
 ## Input
 An interface for reading Java primitive types from a stream of bytes.
 
+* `readBoolean() : boolean`
+* `readChar() : char`
+* `readDouble() : double`
+* `readFloat() : float`
+* `readInt8() : byte`
+* `readInt16() : short`
+* `readInt32() : int`
+* `readInt64() : long`
+* `readUInt8() : int`
+* `readUInt16() : int`
+* `readUInt32() : long`
+* `readUTF() : CharSequence`
+* `read(byte[]) : void`
+* `read(byte[], int, int) : void`
+* `skip(long) : void`
+
 ## Output
 An interface for writing Java primitive types to a stream of bytes.
 
