@@ -50,6 +50,7 @@ An interface for converting an object to and from a stream of bytes.
 * BYTE (uint8) : `byte`
 * CHAR (uint16) : `char`
 * SHORT (int16) : `short`
+* UNSIGNED_SHORT (uint16) : `int`
 * INTEGER (int32) : `int`
 * UNSIGNED_INTEGER (uint32) : `long`
 * LONG (int64) : `long`
@@ -58,7 +59,7 @@ An interface for converting an object to and from a stream of bytes.
 * STRING : `CharSequence`
 * DATE : `java.util.Date`
 
-### Joda-Time
+#### Joda-Time
 * DATE_TIME : `org.joda.time.DateTime`
 * DATE_MIDNIGHT : `org.joda.time.DateMidnight`
 * LOCAL_DATE : `org.joda.time.LocalDate`
