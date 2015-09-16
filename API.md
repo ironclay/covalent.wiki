@@ -86,6 +86,9 @@ An interface for converting an object to and from a stream of bytes.
 #### Jackson 2
 * JSON : `com.fasterxml.jackson.databind.JsonNode`
 
+#### Avro
+* BINARY : `T`
+
 # Text
 
 ## Parsers
