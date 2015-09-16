@@ -6,6 +6,7 @@ Serialization is used to efficiently store or transmit data.
 ## Input
 An interface for reading Java primitive types from a stream of bytes.
 
+### Methods
 * `readBoolean() : boolean`
 * `readChar() : char`
 * `readDouble() : double`
@@ -22,9 +23,13 @@ An interface for reading Java primitive types from a stream of bytes.
 * `read(byte[], int, int) : void`
 * `skip(long) : void`
 
+### Implementations
+* `DataInputAdapter`
+
 ## Output
 An interface for writing Java primitive types to a stream of bytes.
 
+### Methods
 * `writeBoolean(boolean) : void`
 * `writeChar(char) : void`
 * `writeDouble(double) : void`
@@ -37,13 +42,16 @@ An interface for writing Java primitive types to a stream of bytes.
 * `write(byte[], int, int) : void`
 * `writeUTF(CharSequence) : void`
 
+### Implementations
+* `DataOutputAdapter`
+
 ## Serializer
 An interface for converting an object to and from a stream of bytes.
 
 * `read(Input) : T`
 * `write(Output, T) : void`
 
-### Serializers
+### Out-of-the-box Implementations
 * DOUBLE : `double`
 * FLOAT : `float`
 * BOOLEAN : `boolean`
