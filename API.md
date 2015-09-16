@@ -100,6 +100,8 @@ A channel that can read objects.
 * `read() : T`
 * `commit() : void`
 * `rollback() : void`
+* `getCount() : long`
+* `getWaitTime() : long`
 
 ## OutputChannel
 A channel that can write objects.
@@ -108,9 +110,17 @@ A channel that can write objects.
 * `write(T) : void`
 * `flush() : void`
 * `discard() : void`
+* `getCount() : long`
+* `getWaitTime() : long`
 
 ## Queue
 An input and output channel used to transmit data betweens objects in the same container. It's typically backed by an in-memory blocking queue but could be optionally configured to overflow to disk.
+
+### Methods
+* `getSize() : int`
+* `getCapacity() : int`
+* `getInput() : InputChannel`
+* `getOutput() : OutputChannel`
 
 # Endpoints
 Endpoints are used to connect to external systems (i.e. web services, messaging queues, databases, file systems).
