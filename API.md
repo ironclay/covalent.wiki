@@ -107,9 +107,10 @@ A channel that can write objects.
 ### Methods
 * `write(T) : void`
 * `flush() : void`
+* `discard() : void`
 
 ## Queue
-An input and output channel used to transmit data betweens objects in the same container.
+An input and output channel used to transmit data betweens objects in the same container. It's typically backed by an in-memory blocking queue but could be optionally configured to overflow to disk.
 
 # Endpoints
 Endpoints are used to connect to external systems (i.e. web services, messaging queues, databases, file systems).
